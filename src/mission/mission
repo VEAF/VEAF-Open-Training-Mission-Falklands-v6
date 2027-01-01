@@ -31685,7 +31685,7 @@ Plan radio, cartes et détail de chaque zone : voir les images du briefing et le
 				}, -- end of ["color"]
 				["hidden"] = false,
 				["properties"] = {},
-				["radius"] = 800,
+				["radius"] = 1300,
 				["x"] = 88125,
 				["y"] = 93868,
 			}, -- end of [30]
