@@ -178,7 +178,7 @@ def zones():
 
     # ── Bases aériennes (OCA) ────────────────────────────────────────────────
     C = spot(off(A["Port Stanley"], 180, 900), 0, 0, "Port Stanley")   # au sud, hors du SA-15 permanent (2 km au nord)
-    zone("combatZone_PortStanley", C, 800, "Z14 OCA — base aérienne de Port Stanley", "Bases aériennes",
+    zone("combatZone_PortStanley", C, 1300, "Z14 OCA — base aérienne de Port Stanley", "Bases aériennes",
          "L'aérodrome de Port Stanley, tenu par le rouge à 27 nm de Mount Pleasant : chasseurs-bombardiers au "
          "parking, hangars et carburant. Tout détruire au sol ; défense SA-15 et Shilka, sous la QRA de la base.",
          g_fake(C, [("-sa15", "Tor 9A331", 90, 900, ""), ("-shilka", "ZSU-23-4 Shilka", 270, 700, "")], "Z14"),
